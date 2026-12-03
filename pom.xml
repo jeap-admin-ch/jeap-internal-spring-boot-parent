@@ -35,7 +35,7 @@
 
     <groupId>ch.admin.bit.jeap</groupId>
     <artifactId>jeap-internal-spring-boot-parent</artifactId>
-    <version>12.0.1-SNAPSHOT</version>
+    <version>13.0.0-SNAPSHOT</version>
     <name>jeap-internal-spring-boot-parent</name>
     <description>
         A common parent project for jEAP libs. Does not include any jEAP dependencies to avoid circular dependencies.
@@ -53,6 +53,9 @@
              newer Spring Boot than this parent currently pins -->
         <spring-ai.version>2.1.0</spring-ai.version>
         <!-- When updating, check if any 'Version overrides due to CVEs' below can be removed -->
+        <!-- SNYK-JAVA-ORGPOSTGRESQL-22911540, -22922528, -22928030, -22946104,
+             -22953403, -22957226 and -22957227 -->
+        <postgresql.version>42.7.15</postgresql.version>
         <!-- CVE-2026-54515, CVE-2026-59889, CVE-2026-68497, CVE-2026-91776, CVE-2026-91777,
              CVE-2026-110879, CVE-2026-54512, GHSA-mhm7-754m-9p8w (Jackson 2.x) -->
         <jackson-2-bom.version>2.22.4</jackson-2-bom.version>
@@ -99,7 +102,7 @@
         <bcpkix-jdk18on.version>1.87</bcpkix-jdk18on.version>
         <bcprov-jdk18on.version>1.87</bcprov-jdk18on.version>
         <AmazonCorrettoCryptoProvider.version>2.5.0</AmazonCorrettoCryptoProvider.version>
-        <rest-assured.version>6.3.0</rest-assured.version>
+        <rest-assured.version>7.0.0</rest-assured.version>
         <logstash.version>9.0</logstash.version>
         <java-uuid-generator.version>5.2.0</java-uuid-generator.version>
         <json-schema-validator.version>2.2.14</json-schema-validator.version>
@@ -618,6 +621,21 @@
                 <version>${rest-assured.version}</version>
             </dependency>
 
+            <!-- Since REST Assured 7, rest-assured only declares its path engines as optional dependencies:
+                 a project that evaluates JSON or XML paths (e.g. body("field", ...)) must add
+                 json-path-gpath or xml-path-gpath itself. -->
+            <dependency>
+                <groupId>io.rest-assured</groupId>
+                <artifactId>json-path-gpath</artifactId>
+                <version>${rest-assured.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.rest-assured</groupId>
+                <artifactId>xml-path-gpath</artifactId>
+                <version>${rest-assured.version}</version>
+            </dependency>
+            <!-- The pre-7 names json-path and xml-path relocate to the *-gpath modules and are removed in
+                 REST Assured 8. Still managed so that existing consumers keep resolving them. -->
             <dependency>
                 <groupId>io.rest-assured</groupId>
                 <artifactId>json-path</artifactId>

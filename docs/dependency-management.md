@@ -31,11 +31,17 @@ Versions for libraries not covered (or pinned differently) by Spring Boot, inclu
 - Togglz (`togglz-spring-boot-starter`, `togglz-spring-security`)
 - Pact JUnit 5 (consumer and provider, `test` scope)
 - Bouncy Castle (`bcpkix-jdk18on`, `bcprov-jdk18on`) and the Amazon Corretto Crypto Provider
-- `rest-assured` (and its `spring-mock-mvc`, `json-path`, `xml-path` modules)
+- `rest-assured` (and its `spring-mock-mvc`, `json-path-gpath`, `xml-path-gpath` modules; since REST Assured 7
+  `rest-assured` no longer brings a path engine along, so consumers add `json-path-gpath`/`xml-path-gpath` themselves.
+  The old names `json-path` and `xml-path` are still managed and relocate to them)
 - `logstash-logback-encoder`, `commons-collections4`, `protobuf-java`
 - Lombok (also added as a `provided` dependency to every project)
 
 ## Version overrides due to CVEs
+
+PostgreSQL JDBC is centrally pinned through `postgresql.version` to address the findings from the
+2026-12-03 security scan. Consumers inherit the fix through this parent; no per-project dependency
+version is needed.
 
 CVE-driven version overrides are grouped at the bottom of the version properties in `pom.xml`, each
 with a comment naming the CVE. How to pin depends on whether Spring Boot manages the artifact:

@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.0.0] - 2026-12-03
+
+### Changed
+- REST Assured 7 renamed `json-path` and `xml-path` to `json-path-gpath` and `xml-path-gpath` and no longer
+  brings them along with `rest-assured`. The new modules are now managed as well. **Breaking:** projects whose
+  tests evaluate JSON or XML paths (e.g. `body("field", ...)`) fail with "no JSON path engine is on the
+  classpath" until they add `io.rest-assured:json-path-gpath` (or `xml-path-gpath`) as a test dependency.
+  `json-path` and `xml-path` stay managed for now; they relocate to the new names and are removed in REST Assured 8.
+
+### Fixed
+- Manage PostgreSQL JDBC 42.7.15 to fix SNYK-JAVA-ORGPOSTGRESQL-22911540,
+  -22922528, -22928030, -22946104, -22953403, -22957226 and -22957227.
+
+### Dependencies
+- **io.rest-assured** (`rest-assured`, `spring-mock-mvc`, `json-path`, `xml-path`): 6.3.0 → 7.0.0 (major)
+
 ## [12.0.1] - 2026-12-01
 
 ### Changed

@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.2.0] - 2026-12-05
+
+### Dependencies
+- **at.yawk.lz4:lz4-java**: 1.14.1 → 1.15.0 (minor)
+- **com.github.luben:zstd-jni**: 1.5.7-28 → 1.6.0-1 (minor)
+- **org.codehaus.mojo:exec-maven-plugin**: 3.7.0 → 3.8.0 (minor)
+- **org.codehaus.mojo:license-maven-plugin**: 2.9.0 → 2.10.0 (minor)
+- **ch.admin.bit.jeap:jeap-license-template**: 1.5.0 → 1.10.0 (minor)
+- **net.javacrumbs.shedlock:shedlock-spring**: 7.11.0 → 7.12.0 (minor)
+- **net.javacrumbs.shedlock:shedlock-provider-jdbc-template**: 7.11.0 → 7.12.0 (minor)
+- **software.amazon.awssdk:bom**: 2.59.7 → 2.59.15 (patch)
+
 ## [13.1.0] - 2026-12-04
 
 ### Dependencies

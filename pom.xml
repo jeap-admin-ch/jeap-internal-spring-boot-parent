@@ -35,7 +35,7 @@
 
     <groupId>ch.admin.bit.jeap</groupId>
     <artifactId>jeap-internal-spring-boot-parent</artifactId>
-    <version>13.4.0-SNAPSHOT</version>
+    <version>13.5.0-SNAPSHOT</version>
     <name>jeap-internal-spring-boot-parent</name>
     <description>
         A common parent project for jEAP libs. Does not include any jEAP dependencies to avoid circular dependencies.
@@ -78,6 +78,10 @@
         <!-- CVE-2022-36944 (transitive dependency of com.kjetland:mbknor-jackson-jsonschema_2.13, pulled in by
              io.confluent:kafka-avro-serializer and software.amazon.glue:schema-registry-serde) -->
         <scala-library.version>3.10.1</scala-library.version>
+        <!-- CVE-2026-145564 (transitive dependency of software.amazon.glue:schema-registry-serde and
+             org.openrewrite:rewrite-java, not managed by Spring Boot). Check whether it can be removed when
+             schema-registry-serde.version is raised -->
+        <classgraph.version>4.8.201</classgraph.version>
 
         <!-- Plugin versions -->
         <lombok.maven.version>1.18.20.0</lombok.maven.version>
@@ -863,6 +867,12 @@
                 <groupId>org.scala-lang</groupId>
                 <artifactId>scala-library</artifactId>
                 <version>${scala-library.version}</version>
+            </dependency>
+            <!-- Version override due to CVE-2026-145564, see the classgraph.version property -->
+            <dependency>
+                <groupId>io.github.classgraph</groupId>
+                <artifactId>classgraph</artifactId>
+                <version>${classgraph.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [14.0.0] - 2026-12-10
+
+### Dependencies
+- **io.github.classgraph:classgraph**: 4.8.201 → 6.0.3 (major)
+- **org.codehaus.mojo:license-maven-plugin**: 2.10.0 → 2.10.1 (patch)
+- **ch.admin.bit.jeap:jeap-license-template**: 1.11.0 → 1.13.0 (minor)
+- **ch.admin.bit.jeap:jeap-central-publishing-maven-plugin**: 0.27.0 → 0.29.0 (minor)
+- **org.codehaus.plexus:plexus-utils**: 4.2.0 → 4.3.0 (minor)
+- **org.codehaus.plexus:plexus-xml**: 4.2.1 → 4.2.2 (patch)
+
 ## [13.5.0] - 2026-12-09
 
 ### Security

@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.0.0] - 2026-12-12
+
+### Dependencies
+- **software.amazon.awssdk:bom**: 2.60.0 → 2.60.2 (patch)
+- **software.amazon.cryptools:AmazonCorrettoCryptoProvider**: 2.5.0 → 2.6.0 (minor)
+- **io.floci:testcontainers-floci**: 2.17.0 → 2.18.0 (minor)
+- **org.apache.maven:maven-artifact**: 3.10.2 → 3.10.3 (patch)
+- **org.apache.maven:maven-compat**: 3.10.2 → 3.10.3 (patch)
+- **org.apache.maven:maven-core**: 3.10.2 → 3.10.3 (patch)
+- **org.apache.maven:maven-plugin-api**: 3.10.2 → 3.10.3 (patch)
+- **org.eclipse.jgit:org.eclipse.jgit**: 7.8.1.202611041320-r → 8.0.0.202612020050-r (major)
+- **software.amazon.jdbc:aws-advanced-jdbc-wrapper**: 4.7.0 → 4.8.0 (minor)
+
 ## [14.1.0] - 2026-12-11
 
 ### Security

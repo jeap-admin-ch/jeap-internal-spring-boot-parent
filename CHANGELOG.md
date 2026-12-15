@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.1.0] - 2026-12-15
+
+### Dependencies
+- **at.yawk.lz4:lz4-java**: 1.15.0 → 1.16.0 (minor)
+- **com.github.luben:zstd-jni**: 1.6.0-1 → 1.6.0-2 (patch)
+- **io.github.git-commit-id:git-commit-id-maven-plugin**: 10.0.2 → 10.1.0 (minor)
+- **ch.admin.bit.jeap:jeap-license-template**: 1.13.0 → 1.14.0 (minor)
+- **ch.admin.bit.jeap:jeap-central-publishing-maven-plugin**: 0.29.0 → 0.30.0 (minor)
+- **software.amazon.awssdk:bom**: 2.60.2 → 2.60.4 (patch)
+
 ## [15.0.0] - 2026-12-12
 
 ### Dependencies

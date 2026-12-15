@@ -35,7 +35,7 @@
 
     <groupId>ch.admin.bit.jeap</groupId>
     <artifactId>jeap-internal-spring-boot-parent</artifactId>
-    <version>15.0.0-SNAPSHOT</version>
+    <version>15.1.0-SNAPSHOT</version>
     <name>jeap-internal-spring-boot-parent</name>
     <description>
         A common parent project for jEAP libs. Does not include any jEAP dependencies to avoid circular dependencies.
@@ -72,9 +72,9 @@
              not managed by Spring Boot) -->
         <parsson.version>1.1.9</parsson.version>
         <!-- CVE-2026-59949 (transitive dependency of org.apache.kafka:kafka-clients, not managed by Spring Boot) -->
-        <lz4-java.version>1.15.0</lz4-java.version>
+        <lz4-java.version>1.16.0</lz4-java.version>
         <!-- CVE-2026-87795 (transitive dependency of org.apache.kafka:kafka-clients, not managed by Spring Boot) -->
-        <zstd-jni.version>1.6.0-1</zstd-jni.version>
+        <zstd-jni.version>1.6.0-2</zstd-jni.version>
         <!-- CVE-2022-36944 (transitive dependency of com.kjetland:mbknor-jackson-jsonschema_2.13, pulled in by
              io.confluent:kafka-avro-serializer and software.amazon.glue:schema-registry-serde) -->
         <scala-library.version>3.10.1</scala-library.version>
@@ -87,14 +87,14 @@
 
         <!-- Plugin versions -->
         <lombok.maven.version>1.18.20.0</lombok.maven.version>
-        <git-commit-id-maven-plugin.version>10.0.2</git-commit-id-maven-plugin.version>
+        <git-commit-id-maven-plugin.version>10.1.0</git-commit-id-maven-plugin.version>
         <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
         <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
         <org.honton.chas-license-maven-plugin.version>0.0.6</org.honton.chas-license-maven-plugin.version>
         <org.codehaus.mojo-license-maven-plugin.version>2.10.1</org.codehaus.mojo-license-maven-plugin.version>
-        <jeap-license-template.version>1.13.0</jeap-license-template.version>
-        <jeap-central-publishing-maven-plugin.version>0.29.0</jeap-central-publishing-maven-plugin.version>
+        <jeap-license-template.version>1.14.0</jeap-license-template.version>
+        <jeap-central-publishing-maven-plugin.version>0.30.0</jeap-central-publishing-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
         <!-- Keep in sync with maven-plugin-annotations.version, the annotation processor used by this plugin -->
         <maven-plugin-plugin.version>3.16.0</maven-plugin-plugin.version>
@@ -104,7 +104,7 @@
         <commons-collections4.version>4.6.0</commons-collections4.version>
         <pact-jvm.version>4.7.7</pact-jvm.version>
         <togglz.version>4.6.4</togglz.version>
-        <aws.sdk.version>2.60.2</aws.sdk.version>
+        <aws.sdk.version>2.60.4</aws.sdk.version>
         <bcpkix-jdk18on.version>1.87</bcpkix-jdk18on.version>
         <bcprov-jdk18on.version>1.87</bcprov-jdk18on.version>
         <AmazonCorrettoCryptoProvider.version>2.6.0</AmazonCorrettoCryptoProvider.version>

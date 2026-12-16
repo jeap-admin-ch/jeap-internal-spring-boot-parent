@@ -39,6 +39,10 @@ docs/              # Focused, one-topic-per-file documentation
 - When bumping the Spring Boot version, check whether any "Version overrides due to CVEs" can be removed.
 - Keep additions minimal: prefer relying on the inherited Spring Boot BOM over adding explicit
   managed versions.
+- A property in `<properties>` whose name matches a property of the Spring Boot BOM (e.g. `netty.version`,
+  `glassfish-jaxb.version`) overrides the BOM version for all artifacts the BOM manages. It needs no entry in
+  `<dependencyManagement>`. Do not report such a property as "unused" or "CVE fix ineffective". A property whose name
+  is not one of the BOM's, for an artifact the BOM does not manage, does need its own `<dependencyManagement>` entry.
 
 ## Docs
 

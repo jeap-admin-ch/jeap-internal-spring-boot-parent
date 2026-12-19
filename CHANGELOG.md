@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.3.0] - 2026-12-19
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-license-template**: 1.14.0 → 1.19.0 (minor)
+- **ch.admin.bit.jeap:jeap-central-publishing-maven-plugin**: 0.30.0 → 0.35.0 (minor)
+- **software.amazon.awssdk:bom**: 2.60.4 → 2.61.1 (minor)
+- **org.springdoc:springdoc-openapi-starter-webmvc-ui**: 3.2.1 → 3.3.0 (minor)
+- **org.springdoc:springdoc-openapi-starter-common**: 3.2.1 → 3.3.0 (minor)
+- **org.wiremock.integrations:wiremock-spring-boot-standalone**: 4.4.3 → 4.4.5 (patch)
+
 ## [15.2.0] - 2026-12-18
 
 ### Security

@@ -35,7 +35,7 @@
 
     <groupId>ch.admin.bit.jeap</groupId>
     <artifactId>jeap-internal-spring-boot-parent</artifactId>
-    <version>15.3.0-SNAPSHOT</version>
+    <version>15.4.0-SNAPSHOT</version>
     <name>jeap-internal-spring-boot-parent</name>
     <description>
         A common parent project for jEAP libs. Does not include any jEAP dependencies to avoid circular dependencies.
@@ -149,8 +149,13 @@
         <maven-central-autopublish>true</maven-central-autopublish>
         <maven-central-wait-until>validated</maven-central-wait-until>
         <!-- Test config -->
-        <skip.surefire.tests>false</skip.surefire.tests>
-        <skip.failsafe.tests>false</skip.failsafe.tests>
+        <!-- skip.surefire.tests / skip.failsafe.tests are set by the jEAP build pipelines. They default to the
+             standard properties so that -DskipTests (unit and integration tests) and -DskipITs (integration
+             tests) work as usual. -->
+        <skipTests>false</skipTests>
+        <skipITs>false</skipITs>
+        <skip.surefire.tests>${skipTests}</skip.surefire.tests>
+        <skip.failsafe.tests>${skipITs}</skip.failsafe.tests>
         <!-- Pact broker config -->
         <!-- Default is deprecated and will be removed in a future release -->
         <jeap.pact.broker.default-url>https://pactbroker.bit.admin.ch/</jeap.pact.broker.default-url>

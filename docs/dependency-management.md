@@ -62,7 +62,7 @@ behind the version the Spring Boot BOM manages. Run it locally with `ci/check-ve
 
 - `maven-compiler-plugin` (release `25`, full annotation processing, `-Xlint` flags)
 - `maven-surefire-plugin` (including Pact provider system properties)
-- `maven-failsafe-plugin` (integration tests)
+- `maven-failsafe-plugin` (integration tests; see [tests.md](tests.md) for skipping tests)
 - `jacoco-maven-plugin` for coverage
 - `sonar-maven-plugin` for the Sonar analysis, managed so that `mvn sonar:sonar` runs a fixed plugin
   version instead of the one the plugin prefix currently resolves to

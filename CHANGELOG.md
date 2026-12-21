@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.4.1] - 2026-12-21
+
+### Security
+- Upgrade Spring Boot from 4.2.0 to 4.2.1. This brings Tomcat 11.0.30, Spring Framework 7.1.1, Spring Kafka 4.2.1 and
+  Spring Security 7.2.1 and addresses the findings in tomcat-embed-core/-websocket, spring-core, spring-web,
+  spring-webmvc, spring-context-support, spring-kafka and spring-security-oauth2-authorization-server.
+- Upgrade Spring AI from 2.1.0 to 2.1.1 (DoS in mcp-spring-webmvc and spring-ai-starter-mcp-server-webmvc).
+- Remove the `netty.version` and `postgresql.version` overrides, as Spring Boot 4.2.1 now manages the same versions
+  (4.2.22.Final and 42.7.15).
+
 ## [15.4.0] - 2026-12-21
 
 ### Changed

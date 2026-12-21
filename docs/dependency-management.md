@@ -39,9 +39,7 @@ Versions for libraries not covered (or pinned differently) by Spring Boot, inclu
 
 ## Version overrides due to CVEs
 
-PostgreSQL JDBC is centrally pinned through `postgresql.version` to address the findings from the
-2026-12-03 security scan. Consumers inherit the fix through this parent; no per-project dependency
-version is needed.
+Consumers inherit the fixes through this parent; no per-project dependency version is needed.
 
 CVE-driven version overrides are grouped at the bottom of the version properties in `pom.xml`, each
 with a comment naming the CVE. How to pin depends on whether Spring Boot manages the artifact:

@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.6.0] - 2026-12-26
+
+### Dependencies
+- **org.xerial.snappy:snappy-java**: 1.1.10.12 → 1.1.10.13 (patch)
+- **com.github.luben:zstd-jni**: 1.6.0-2 → 1.6.0-3 (patch)
+- **ch.admin.bit.jeap:jeap-license-template**: 1.21.0 → 1.22.0 (minor)
+- **ch.admin.bit.jeap:jeap-central-publishing-maven-plugin**: 0.37.1 → 0.38.0 (minor)
+- **net.javacrumbs.shedlock:shedlock-spring**: 7.12.0 → 7.13.0 (minor)
+- **net.javacrumbs.shedlock:shedlock-provider-jdbc-template**: 7.12.0 → 7.13.0 (minor)
+- **software.amazon.awssdk:bom**: 2.61.4 → 2.61.6 (patch)
+- **org.opensearch.client:opensearch-java**: 3.11.0 → 3.11.1 (patch)
+
 ## [15.5.0] - 2026-12-22
 
 ### Dependencies

@@ -35,7 +35,7 @@
 
     <groupId>ch.admin.bit.jeap</groupId>
     <artifactId>jeap-internal-spring-boot-parent</artifactId>
-    <version>15.6.0-SNAPSHOT</version>
+    <version>15.7.0-SNAPSHOT</version>
     <name>jeap-internal-spring-boot-parent</name>
     <description>
         A common parent project for jEAP libs. Does not include any jEAP dependencies to avoid circular dependencies.
@@ -82,6 +82,10 @@
 
         <!-- CVE-2026-92877 in org.glassfish.jaxb:jaxb-core -->
         <glassfish-jaxb.version>4.0.10</glassfish-jaxb.version>
+        <!-- CVE-2026-135460, CVE-2026-135461 in org.apache.httpcomponents.client5:httpclient5 (transitive dependency of
+             software.amazon.msk:aws-msk-iam-auth and spring-cloud-starter-vault-config). Remove once Spring Boot
+             manages httpclient5 >= 5.6.6 -->
+        <httpclient5.version>5.6.6</httpclient5.version>
 
         <!-- Plugin versions -->
         <lombok.maven.version>1.18.20.0</lombok.maven.version>

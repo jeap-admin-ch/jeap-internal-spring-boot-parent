@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.8.0] - 2026-12-29
+
+### Dependencies
+- **at.yawk.lz4:lz4-java**: 1.16.0 → 1.17.0 (minor)
+- **io.github.classgraph:classgraph**: 6.0.3 → 6.0.4 (patch)
+- **ch.admin.bit.jeap:jeap-license-template**: 1.22.0 → 1.23.0 (minor)
+- **software.amazon.awssdk:bom**: 2.61.6 → 2.61.7 (patch)
+- **com.fasterxml.uuid:java-uuid-generator**: 5.2.0 → 5.2.1 (patch)
+- **io.floci:testcontainers-floci**: 2.18.1 → 2.19.0 (minor)
+- **org.springdoc:springdoc-openapi-starter-webmvc-ui**: 3.3.0 → 3.3.1 (patch)
+- **org.springdoc:springdoc-openapi-starter-common**: 3.3.0 → 3.3.1 (patch)
+
 ## [15.7.0] - 2026-12-29
 
 ### Security

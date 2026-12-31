@@ -1,6 +1,5 @@
 # Created by .ignore support plugin (hsz.mobi)
 target/
-!.mvn/wrapper/maven-wrapper.jar
 
 ### STS ###
 .apt_generated
@@ -20,3 +19,7 @@ target/
 !.idea/runConfigurations/
 
 *.versionsBackup
+
+# Maven wrapper: only-script, no jar, no mvnw.cmd
+.mvn/wrapper/maven-wrapper.jar
+mvnw.cmd
